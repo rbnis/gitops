@@ -8,6 +8,10 @@ spec:
   dnsNames:
     - rbn.is
     - "*.rbn.is"
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
   issuerRef:
     name: letsencrypt-production
     kind: ClusterIssuer
