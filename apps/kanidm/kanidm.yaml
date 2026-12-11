@@ -9,7 +9,7 @@ spec:
   domainAppearance:
     displayName: auth.rbn.is
 
-  image: kanidm/server:1.12.2
+  image: kanidm/server:1.12.3
   imagePullPolicy: IfNotPresent
 
   ldapPortName: ldaps
