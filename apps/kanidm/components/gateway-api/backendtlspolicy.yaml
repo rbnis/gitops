@@ -7,6 +7,12 @@ spec:
     - group: ""
       kind: Service
       name: rbnis
+      sectionName: https
   validation:
     hostname: auth.rbn.is
     wellKnownCACertificates: System
+  options:
+    kgateway.dev/min-tls-version: "1.2"
+    kgateway.dev/max-tls-version: "1.3"
+    kgateway.dev/ecdh-curves: "X25519MLKEM768,X25519,P-256,P-384"
+    kgateway.dev/signature-algorithms: "ecdsa_secp384r1_sha384,ecdsa_secp256r1_sha256,rsa_pss_rsae_sha256,rsa_pkcs1_sha256"
